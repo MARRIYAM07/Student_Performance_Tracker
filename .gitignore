@@ -1,0 +1,10 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+
+# IDE configs
+.idea/
+.vscode/
+
+# Project outputs (Optional: add if you don't want to track generated PDFs/images)
+#outputs/

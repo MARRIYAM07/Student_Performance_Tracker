@@ -1,0 +1,152 @@
+[
+    {
+        "Name": "Ali",
+        "Hours_Studied": 20,
+        "Previous_Score": 75,
+        "Attendance_%": 85,
+        "Final_Score": 82,
+        "Email": "ali@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Sara",
+        "Hours_Studied": 5,
+        "Previous_Score": 40,
+        "Attendance_%": 45,
+        "Final_Score": 48,
+        "Email": "sara@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Ahmed",
+        "Hours_Studied": 15,
+        "Previous_Score": 68,
+        "Attendance_%": 70,
+        "Final_Score": 71,
+        "Email": "ahmed@gmail.com",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Fatima",
+        "Hours_Studied": 25,
+        "Previous_Score": 88,
+        "Attendance_%": 92,
+        "Final_Score": 90,
+        "Email": "fatima@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Bilal",
+        "Hours_Studied": 3,
+        "Previous_Score": 35,
+        "Attendance_%": 40,
+        "Final_Score": 38,
+        "Email": "bilal@university.edu",
+        "Email_Valid": true,
+        "At_Risk": true
+    },
+    {
+        "Name": "Zara",
+        "Hours_Studied": 18,
+        "Previous_Score": 72,
+        "Attendance_%": 80,
+        "Final_Score": 76,
+        "Email": "zara@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Hassan",
+        "Hours_Studied": 8,
+        "Previous_Score": 55,
+        "Attendance_%": 60,
+        "Final_Score": 58,
+        "Email": "hassan@gmail.com",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Ayesha",
+        "Hours_Studied": 22,
+        "Previous_Score": 82,
+        "Attendance_%": 88,
+        "Final_Score": 85,
+        "Email": "ayesha@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Usman",
+        "Hours_Studied": 4,
+        "Previous_Score": 30,
+        "Attendance_%": 42,
+        "Final_Score": 35,
+        "Email": "usman@university.edu",
+        "Email_Valid": true,
+        "At_Risk": true
+    },
+    {
+        "Name": "Sana",
+        "Hours_Studied": 12,
+        "Previous_Score": 65,
+        "Attendance_%": 68,
+        "Final_Score": 67,
+        "Email": "sana@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Kamran",
+        "Hours_Studied": 16,
+        "Previous_Score": 70,
+        "Attendance_%": 75,
+        "Final_Score": 72,
+        "Email": "kamran@gmail.com",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Hira",
+        "Hours_Studied": 6,
+        "Previous_Score": 48,
+        "Attendance_%": 50,
+        "Final_Score": 50,
+        "Email": "hira@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Tariq",
+        "Hours_Studied": 19,
+        "Previous_Score": 78,
+        "Attendance_%": 83,
+        "Final_Score": 80,
+        "Email": "tariq@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    },
+    {
+        "Name": "Nida",
+        "Hours_Studied": 2,
+        "Previous_Score": 25,
+        "Attendance_%": 30,
+        "Final_Score": 28,
+        "Email": "nida_university.edu",
+        "Email_Valid": false,
+        "At_Risk": true
+    },
+    {
+        "Name": "Asad",
+        "Hours_Studied": 14,
+        "Previous_Score": 66,
+        "Attendance_%": 72,
+        "Final_Score": 69,
+        "Email": "asad@university.edu",
+        "Email_Valid": true,
+        "At_Risk": false
+    }
+]
