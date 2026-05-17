@@ -47,11 +47,6 @@ Student-Performance-Tracker/
 │   ├── student_performance_plot.png
 │   └── progress_report.pdf
 │
-├── tests/
-│   ├── test_data_wrangler.py
-│   ├── test_ai_model.py
-│   └── test_oop_models.py
-│
 ├── requirements.txt
 ├── README.md
 └── .gitignore
